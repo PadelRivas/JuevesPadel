@@ -141,6 +141,14 @@ const appData = {
         {
             "id_partido": 39,
             "fecha": "2026-11-26"
+        },
+        {
+            "id_partido": 40,
+            "fecha": "2026-12-03"
+        },
+        {
+            "id_partido": 41,
+            "fecha": "2026-12-03"
         }
     ],
     "parejas": [
@@ -363,6 +371,26 @@ const appData = {
             "id_pareja": 75,
             "id_jugador1": 6,
             "id_jugador2": 10
+        },
+        {
+            "id_pareja": 76,
+            "id_jugador1": 7,
+            "id_jugador2": 12
+        },
+        {
+            "id_pareja": 77,
+            "id_jugador1": 2,
+            "id_jugador2": 11
+        },
+        {
+            "id_pareja": 78,
+            "id_jugador1": 1,
+            "id_jugador2": 5
+        },
+        {
+            "id_pareja": 79,
+            "id_jugador1": 3,
+            "id_jugador2": 9
         }
     ],
     "resultados": [
@@ -480,6 +508,11 @@ const appData = {
             "id_resultado": 23,
             "id_partido": 39,
             "equipo_ganador": 1
+        },
+        {
+            "id_resultado": 24,
+            "id_partido": 40,
+            "equipo_ganador": 2
         }
     ],
     "sets": [
@@ -846,6 +879,20 @@ const appData = {
             "numero_set": 2,
             "juegos_equipo1": 6,
             "juegos_equipo2": 2
+        },
+        {
+            "id_set": 53,
+            "id_partido": 40,
+            "numero_set": 1,
+            "juegos_equipo1": 4,
+            "juegos_equipo2": 6
+        },
+        {
+            "id_set": 54,
+            "id_partido": 40,
+            "numero_set": 2,
+            "juegos_equipo1": 4,
+            "juegos_equipo2": 6
         }
     ],
     "partido_pareja": [
@@ -1123,6 +1170,30 @@ const appData = {
             "id_partido_pareja": 78,
             "id_partido": 39,
             "id_pareja": 75,
+            "equipo": 2
+        },
+        {
+            "id_partido_pareja": 79,
+            "id_partido": 40,
+            "id_pareja": 76,
+            "equipo": 1
+        },
+        {
+            "id_partido_pareja": 80,
+            "id_partido": 40,
+            "id_pareja": 77,
+            "equipo": 2
+        },
+        {
+            "id_partido_pareja": 81,
+            "id_partido": 41,
+            "id_pareja": 78,
+            "equipo": 1
+        },
+        {
+            "id_partido_pareja": 82,
+            "id_partido": 41,
+            "id_pareja": 79,
             "equipo": 2
         }
     ]};
