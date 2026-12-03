@@ -513,6 +513,11 @@ const appData = {
             "id_resultado": 24,
             "id_partido": 40,
             "equipo_ganador": 2
+        },
+        {
+            "id_resultado": 25,
+            "id_partido": 41,
+            "equipo_ganador": 0
         }
     ],
     "sets": [
@@ -893,6 +898,27 @@ const appData = {
             "numero_set": 2,
             "juegos_equipo1": 4,
             "juegos_equipo2": 6
+        },
+        {
+            "id_set": 55,
+            "id_partido": 41,
+            "numero_set": 1,
+            "juegos_equipo1": 4,
+            "juegos_equipo2": 6
+        },
+        {
+            "id_set": 56,
+            "id_partido": 41,
+            "numero_set": 2,
+            "juegos_equipo1": 6,
+            "juegos_equipo2": 4
+        },
+        {
+            "id_set": 57,
+            "id_partido": 41,
+            "numero_set": 3,
+            "juegos_equipo1": 5,
+            "juegos_equipo2": 4
         }
     ],
     "partido_pareja": [
