@@ -153,6 +153,10 @@ const appData = {
         {
             "id_partido": 42,
             "fecha": "2026-12-10"
+        },
+        {
+            "id_partido": 43,
+            "fecha": "2026-12-17"
         }
     ],
     "parejas": [
@@ -400,6 +404,11 @@ const appData = {
             "id_pareja": 80,
             "id_jugador1": 2,
             "id_jugador2": 4
+        },
+        {
+            "id_pareja": 81,
+            "id_jugador1": 5,
+            "id_jugador2": 9
         }
     ],
     "resultados": [
@@ -531,6 +540,11 @@ const appData = {
         {
             "id_resultado": 26,
             "id_partido": 42,
+            "equipo_ganador": 1
+        },
+        {
+            "id_resultado": 27,
+            "id_partido": 43,
             "equipo_ganador": 1
         }
     ],
@@ -947,6 +961,27 @@ const appData = {
             "numero_set": 2,
             "juegos_equipo1": 6,
             "juegos_equipo2": 4
+        },
+        {
+            "id_set": 60,
+            "id_partido": 43,
+            "numero_set": 1,
+            "juegos_equipo1": 4,
+            "juegos_equipo2": 6
+        },
+        {
+            "id_set": 61,
+            "id_partido": 43,
+            "numero_set": 2,
+            "juegos_equipo1": 6,
+            "juegos_equipo2": 2
+        },
+        {
+            "id_set": 62,
+            "id_partido": 43,
+            "numero_set": 3,
+            "juegos_equipo1": 6,
+            "juegos_equipo2": 2
         }
     ],
     "partido_pareja": [
@@ -1260,6 +1295,18 @@ const appData = {
             "id_partido_pareja": 84,
             "id_partido": 42,
             "id_pareja": 80,
+            "equipo": 2
+        },
+        {
+            "id_partido_pareja": 85,
+            "id_partido": 43,
+            "id_pareja": 81,
+            "equipo": 1
+        },
+        {
+            "id_partido_pareja": 86,
+            "id_partido": 43,
+            "id_pareja": 76,
             "equipo": 2
         }
     ]};
